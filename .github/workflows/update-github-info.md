@@ -23,6 +23,7 @@ network:
     - github.com
     - github.blog
     - blog.github.com
+    - awesome-copilot.github.com
 safe-outputs:
   create-pull-request:
     title-prefix: "[github-info] "
@@ -37,12 +38,16 @@ Read `notes/mona-notes.md` and `site/content/github-info.md`. Fetch:
 
 - https://github.blog/latest/
 - https://github.blog/changelog/
+- https://awesome-copilot.github.com/workflows/
 
 Review items published in the last seven days. Add only new, accurate updates
 that help developers learn GitHub faster and fit the page's existing themes.
+Review the Awesome Copilot workflows collection as an additional source for
+practical GitHub and GitHub Copilot workflow ideas, and cite its relevant
+workflows with direct links when used.
 Keep summaries short and practical. Cite each update with a direct link to its
-GitHub Blog or Changelog source. Preserve the existing page structure and
-content that remains useful; do not invent facts or duplicate existing updates.
+source. Preserve the existing page structure and content that remains useful;
+do not invent facts or duplicate existing updates.
 
 If either source or the notes cannot be read, or there is no useful new content,
 do not change the page; call `noop` with a brief reason. Otherwise edit only
